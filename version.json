@@ -1,6 +1,6 @@
 {
   "version": "v1.0.4",
   "url": "https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.4/ParkTerm_v1.0.4.exe",
-  "changelog": "ParkTerm v1.0.4 更新说明：\n1. 大幅优化 VMS-U / UG 未开启 SSH 开关时的连接耗时（快速探测端口 ≤2s 弹出 WEB 密码框，消除双倍超时）\n2. 优化输入 WEB 密码后自动开启 SSH 流程：直连设备开启并轮询端口就绪，开启后约 0.5~1.5s 内自动进入终端\n3. 统一终端「历史命令」「导出会话日志」与文件管理「新建」「上传」图标的双色微填充与明暗主题配色\n4. 升级自动更新通道：源码仓库保持私有，使用独立公开 Release 通道 + 双源并发版本校验与启动弹窗提醒",
+  "changelog": "ParkTerm v1.0.4 更新说明：\n1. 新增「跟随系统」主题模式（支持跟随系统 / 浅色 / 深色三档切换，自动同步 Windows 系统外观与多标签终端配色）\n2. 全面优化 VMS-B Runtime 清理（SSH & 串口双通道）：串口 gzip+base64 安全小分片提速约 5 倍、修复 df 折行解析、无 nohup 兼容与重启断连处理\n3. 大幅优化 VMS-U / UG 未开启 SSH 开关时的连接与自动开启 SSH 耗时（≤2s 弹出 WEB 密码框，开启后 ~1s 自动进入终端）\n4. 统一终端「历史命令」「导出会话日志」与文件管理「新建」「上传」图标色彩，升级独立公开 Release 自动更新通道与启动弹窗提醒",
   "forceUpdate": false
 }
