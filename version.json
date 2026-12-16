@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.5",
-  "url": "https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5/ParkTerm_v1.0.5.exe",
-  "changelog": "1、支持在线更新。\n2、支持设备发现搜索。\n3、支持中英语言切换。\n4、支持VX-U组件安装升级。\n5、UI优化、解决已知问题。\n如更新失败，请前往 https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5/ParkTerm_v1.0.5.exe 下载。",
+  "version": "v1.0.5.1",
+  "url": "https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.1/ParkTerm_v1.0.5.1.exe",
+  "changelog": "1、SSH 文件管理支持多选、拖拽和批量上传，TFTP 支持多选文件。\n2、优先从 Gitee 检查更新，并保留 GitHub 备用下载。\n3、更新失败时提供手动下载链接，升级后按新版本命名标准 EXE。\n如更新失败，请前往 https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.1/ParkTerm_v1.0.5.1.exe 下载。",
   "forceUpdate": true
 }
