@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.5.1",
-  "url": "https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.1/ParkTerm_v1.0.5.1.exe",
-  "changelog": "1、SSH 文件管理支持多选、拖拽和批量上传，TFTP 支持多选文件。\n2、优先从 Gitee 检查更新，并保留 GitHub 备用下载。\n3、更新失败时提供手动下载链接，升级后按新版本命名标准 EXE。\n如更新失败，请前往 https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.1/ParkTerm_v1.0.5.1.exe 下载。",
+  "version": "v1.0.5.3",
+  "url": "https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.3/ParkTerm_v1.0.5.3.exe",
+  "changelog": "1、优化串口与 SSH 底部设备信息（型号、版本、SN）加载：进入会话立即加载，失败或不全时按 1/3/5 分钟自动重试，有更新即刷新，5 分钟后停止重试。\n2、优化二级环境检测与进入流程（进入即探测、VMS-B 等待与防重复进入优化）。\n如更新失败，请前往 https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.3/ParkTerm_v1.0.5.3.exe 下载。",
   "forceUpdate": true
 }
