@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.5.3",
-  "url": "https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.3/ParkTerm_v1.0.5.3.exe",
-  "changelog": "1、优化串口与 SSH 底部设备信息（型号、版本、SN）加载：进入会话立即加载，失败或不全时按 1/3/5 分钟自动重试，有更新即刷新，5 分钟后停止重试。\n2、优化二级环境检测与进入流程（进入即探测、VMS-B 等待与防重复进入优化）。\n如更新失败，请前往 https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.3/ParkTerm_v1.0.5.3.exe 下载。",
+  "version": "v1.0.5.4",
+  "url": "https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.4/ParkTerm_v1.0.5.4.exe",
+  "changelog": "1、优化 VMS-B Runtime 清理体验：支持自动识别并接管设备端历史运行中的清理脚本、自动清除残留锁文件，以中文分步展示进度与友好报错，支持后台运行及按需展开查看实时运行日志。\n2、重构 Windows 自更新替换机制：移除 .bat 批处理依赖，改用原生自更新程序、.tmp 暂存与全流程重试机制，并支持启动自动清理历史残留更新文件。\n如更新失败，请前往 https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.4/ParkTerm_v1.0.5.4.exe 下载。",
   "forceUpdate": true
 }
