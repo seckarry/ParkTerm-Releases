@@ -1,6 +1,8 @@
 {
-  "version": "v1.0.5.4",
-  "url": "https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.4/ParkTerm_v1.0.5.4.exe",
-  "changelog": "1、优化 VMS-B Runtime 清理体验：支持自动识别并接管设备端历史运行中的清理脚本、自动清除残留锁文件，以中文分步展示进度与友好报错，支持后台运行及按需展开查看实时运行日志。\n2、重构 Windows 自更新替换机制：移除 .bat 批处理依赖，改用原生自更新程序、.tmp 暂存与全流程重试机制，并支持启动自动清理历史残留更新文件。\n如更新失败，请前往 https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.4/ParkTerm_v1.0.5.4.exe 下载。",
-  "forceUpdate": true
+  "changelog": "1、优化上传同名文件时的保护机制，取消或传输失败时保留原文件。\n2、增加更新包签名和完整性校验，优化多源版本选择及更新回退。\n3、修复二级环境误判、跨标签页日志串扰和串口传输确认问题。\n4、完善 Runtime 清理的英文提示。",
+  "forceUpdate": true,
+  "sha256": "5fabf0f2f9aed4a5280b8d02f5e3c5791a4b79470f216cab2cdf8ede7a637d45",
+  "signature": "rm8YiFqUPGXIp6rYdgs86IRoNF72qasxFx3muLOUZxo5l17j3mkt6y7IA96aYdVCHj4BWhpxQnMEW9xlP0izDg==",
+  "url": "https://github.com/seckarry/ParkTerm-Releases/releases/download/v1.0.5.5/ParkTerm_v1.0.5.5.exe",
+  "version": "v1.0.5.5"
 }
